@@ -14,4 +14,4 @@
 |    [兵器](./weapon/)    | [超维模组](./weapon-module/) |                                |                     |
 | [进阶材料](./material/) |      [品质](./quality/)      |    [消耗品](./consumable/)     |                     |
 |   [局内buff](./buff/)   |    [恶人方程](./villain/)    |
-|  [壁纸](./wallpaper/)   |   [立绘](./illustration/)    |        [图标](./logo/)         |                     |
+|  [壁纸](./wallpaper/)   |       [图标](./logo/)        |                                |                     |
